@@ -9,9 +9,19 @@ User can load any sistem's diagram into application, but diagram has to be saved
 
 The same goes for exploits and assets. If you don't like given definitions, or you want to add more exploits and assets, you can simply modify their XML files. When doing this keep in mind that you'll need to update the rule-engine rule files, so that your changes can be included in analyzing process.
 
-## How does it work?
-When the analyzing process is started system checks if the 
+## Input and output
 
+## How does it work?
+When the analyzing process is started system checks if the required XML documents are valid, and loads them afterwards. These documents are: asset definitions document, exploits definition document and system diagram (which will be analyzed).
+
+Because elements on system diagram contains only id's of the assets they hold, system has to merge assets to diagram elements using these id's. After merging, application can easily access properties of each element assets.
+
+Next step is decomposing diagram into patterns that will be analyzed. Algorithm goes trough every diagram's node and finds all the other nodes that are directly or indirectly leading to this one. Patterns are made out of these links. Also, every node has a pattern representing itself (this pattern has no links, just node).
+
+For example, diagram like this:
+`a <-----> b <-----> c`
+Would give us these patterns:
+`a`, `a <----- b`, `a <----- b <----- c`, `b`, `b <----- a`, `b <----- c`, `c`, `c <----- b`, `c <----- b <----- a`
 
 ## What it is made of?
 EDS is implemented using Java technology version 8. Besides java, project holds two more libraries: drools-compiler and kie-api. First one contains the compiler/builder components to take rule source, and build executable rule bases. Second library provides a knowledge-centric API, whish is used to create service and session that will execute rules.
