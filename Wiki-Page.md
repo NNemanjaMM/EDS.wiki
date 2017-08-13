@@ -51,8 +51,11 @@ would give us these patterns:
 `a`, `a <----- b`, `a <----- b <----- c`, `b`, `b <----- a`, `b <----- c`, `c`, `c <----- b`, `c <----- b <----- a`
 
 ### 4. Analyzing diagram patterns
-After diagram is decomposed to patterns, set of rules are applied to these patterns. Every asset has corresponding rules definition file. At the beginning, first rule on every file is activated. This rule checks if pattern contains resource corresponding to this file. If it does - rest of rules in that file are activated in defined order. If it does not - rest of rules in that file won't be activated. 
+After diagram is decomposed to patterns, set of rules are applied to these patterns. Every asset has corresponding rules definition file. At the beginning, first rule of every file is activated. This rule checks if pattern contains resource corresponding to this file. If it does - next group of rules in that file is activated. If it does not - rest of rules in that file won't be activated. 
 
+Rest of the rules are checking type of nodes and links in pattern. Depending on the type, different subgroup of rules is activated. This subgroup controls attributes specific for that element type. For some sort of exploits, rules may be more specific and even check all of the elements in pattern and their attributes.
+
+When patterns's potential exploit is discovered, it's id is added to this pattern's list of discovered exploits.
 
 ### 5. Applying exploits
 When potential exploits are discovered for each pattern and their id's are saved, system loads exploits definitions. Using exploit id's system merges exploit definitions to patterns. Now, patterns contain definitions of exploits which are found over it and every definition contains exploit description and recommended countermeasures.
