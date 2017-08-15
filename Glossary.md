@@ -26,6 +26,8 @@ When the asset is defined following properties have to be specified:
 7. impactIntegrity - An integer value which tells what is an impact of losing the integrity of this asset, where `1` is the lowest and `5` is the highest impact. If we are not protecting this asset's integrity, this attribute wouldn't be considered
 8. impactAvailability - An integer value which tells what is an impact of losing the availability of this asset, where `1` is the lowest and `5` is the highest impact. If we are not protecting this asset's availability, this attribute wouldn't be considered
 
+Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki)
+
 ## Exploit definitions
 
 [Exploit definitions](https://github.com/NNemanjaMM/EDS/blob/master/TAS-Solution/resources/diagrams/exploits_definition.xml) is an XML file where exploits are defined. Only exploits that are defined in this file can be used in the application. The user can add new exploits definitions, modify or delete existing by modifying exploits definitions file. Exploit definitions file has to be in accordance with its [XML Schema](https://github.com/NNemanjaMM/EDS/blob/master/TAS-Solution/resources/schemas/ExploitsSchema.xsd) after any modification. Otherwise, the system won't be functioning properly.
@@ -51,3 +53,5 @@ The structure of the exploit definition is following:
 2. exploitTitle - Name of the exploit that will be shown to user
 3. description - Text with links that describes an exploit
 4. countermeasures - Text with links that recommends how to fix vulnerabilities that are causing this exploit
+
+Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki)
