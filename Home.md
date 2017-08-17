@@ -67,6 +67,17 @@ EDS is implemented using Java technology version 8. Besides Java, the project ho
 
 One more tool is used in this project and it is Maven. It helps to easily download required libraries, compile and build this project.
 
+## Who should use it?
+
+Anybody can be using the system and anybody can create input files. Anyway, it is recommended for it to be used this way. In order to get the most precise results, a different type of users should be creating different input files.
+
+- Input files which represent system architecture such as system's data flow diagram and DFD's XML schema should be created by the system architect
+- The knowledge base (which is written in rule definition files) and exploits definition file should be created by a security expert
+- Asset definitions file should be created by a person from management
+- The final report should be handed over to an employee who is working as system architect or manager
+
+As it is stated before, this is not an obligation but a suggestion in order to get the most out of this system.
+
 ## Take a look
 
 The application has a modest user interface and it is easy to use. 
