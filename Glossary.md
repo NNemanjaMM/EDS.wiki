@@ -2,7 +2,7 @@
 
 ## Asset definitions
 
-[Asset definitions](https://github.com/NNemanjaMM/EDS/blob/master/TAS-Solution/resources/diagrams/assets_definition.xml) is an XML file where assets are defined. Only assets that are defined in this file can be used in the application. The user can add new asset definitions, modify or delete existing by modifying asset definitions file. Asset definitions file has to be in accordance with its [XML Schema](https://github.com/NNemanjaMM/EDS/blob/master/TAS-Solution/resources/schemas/AssetSchema.xsd) after any modification. Otherwise, the system won't be functioning properly.
+[Asset definitions](https://github.com/NNemanjaMM/EDS/blob/master/EDS-Solution/resources/diagrams/assets_definition.xml) is an XML file where assets are defined. Only assets that are defined in this file can be used in the application. The user can add new asset definitions, modify or delete existing by modifying asset definitions file. Asset definitions file has to be in accordance with its [XML Schema](https://github.com/NNemanjaMM/EDS/blob/master/EDS-Solution/resources/schemas/AssetSchema.xsd) after any modification. Otherwise, the system won't be functioning properly.
 
 Asset from asset definitions file is mapped to diagram element using its id. 
 
@@ -30,7 +30,7 @@ Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki)
 
 ## Exploit definitions
 
-[Exploit definitions](https://github.com/NNemanjaMM/EDS/blob/master/TAS-Solution/resources/diagrams/exploits_definition.xml) is an XML file where exploits are defined. Only exploits that are defined in this file can be used in the application. The user can add new exploits definitions, modify or delete existing by modifying exploits definitions file. Exploit definitions file has to be in accordance with its [XML Schema](https://github.com/NNemanjaMM/EDS/blob/master/TAS-Solution/resources/schemas/ExploitsSchema.xsd) after any modification. Otherwise, the system won't be functioning properly.
+[Exploit definitions](https://github.com/NNemanjaMM/EDS/blob/master/EDS-Solution/resources/diagrams/exploits_definitions.xml) is an XML file where exploits are defined. Only exploits that are defined in this file can be used in the application. The user can add new exploits definitions, modify or delete existing by modifying exploits definitions file. Exploit definitions file has to be in accordance with its [XML Schema](https://github.com/NNemanjaMM/EDS/blob/master/EDS-Solution/resources/schemas/ExploitsSchema.xsd) after any modification. Otherwise, the system won't be functioning properly.
 
 Exploit from the exploit definitions file is mapped to the exploit occurrence in rule definitions files using its id. 
 
