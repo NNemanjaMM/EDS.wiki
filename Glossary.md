@@ -26,7 +26,7 @@ When the asset is defined following properties have to be specified:
 7. impactIntegrity - An integer value which tells what is an impact of losing the integrity of this asset, where `1` is the lowest and `5` is the highest impact. If we are not protecting this asset's integrity, this attribute wouldn't be considered
 8. impactAvailability - An integer value which tells what is an impact of losing the availability of this asset, where `1` is the lowest and `5` is the highest impact. If we are not protecting this asset's availability, this attribute wouldn't be considered
 
-Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki)
+Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki).
 
 ## Exploit definitions
 
@@ -54,4 +54,24 @@ The structure of the exploit definition is following:
 3. description - Text with links that describes an exploit
 4. countermeasures - Text with links that recommends how to fix vulnerabilities that are causing this exploit
 
-Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki)
+Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki).
+
+## XML Schema Apply Tool
+
+This tool is implemented as a batch file that creates object model from given XML schema which is compiled and packed into java library file (.jre). Library file contains definitions of elements defined in XML schema. Library is used by the EDS application to import and decompose input diagram.
+
+Conversion of XML schema to object model is implemented using XJC tool. Java classes are compiled using JAVAC and packed into the library using JAR tool.
+
+Tool's batch file should be run from Windows Command Prompt, with one parameter that represents XML schema location.
+
+Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki).
+
+## .tm7 to Input DFD Conversion Tool
+
+.tm7 to Input DFD Conversion Tool is a Java application which can convert DFDs created with Microsoft Threat Modelling Tool to DFDs suitable for this system.
+
+Conversion Tool goes through .tm7 file looking for DFD elements definition. When an element is found, the tool creates a corresponding input DFD element and rewrites its attributes into corresponding attributes of a new element. When rewriting flow elements, tool finds elements that are connected by the flow on the original diagram and sets the duplicate flow to connect their matching elements. After the process is done, tool creates XML file with new DFD. 
+
+This tool should be run from Windows Command Prompt with a .tm7 file location given as a parameter.
+
+Go back to [wiki home](https://github.com/NNemanjaMM/EDS/wiki).
