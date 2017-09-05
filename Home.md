@@ -9,7 +9,7 @@ The input diagram is an XML document which defined under the [XML Schema](https:
 
 ## System structure
 
-<p align="center"><img width="350" src="https://github.com/NNemanjaMM/EDS/blob/master/Wiki-Resources/structure.png"/></p>
+<p align="center"><img width="600" src="https://github.com/NNemanjaMM/EDS/blob/master/Wiki-Resources/structure.png"/></p>
 
 The system consists of five components:
 1. EDS Application (written in Java) - Main part of the system that manages resource files, decomposes DFD into patterns, generates reports, etc.
@@ -17,11 +17,13 @@ The system consists of five components:
 3. Data Flow Diagram Schema (XML Schema file) - XML Schema used to validate input DFD
 4. [Exploit Definitions](https://github.com/NNemanjaMM/EDS/wiki/Glossary#exploit-definitions) (XML file) - Contains definitions of exploits which can be found and are used in rules
 5. [Asset Definitions](https://github.com/NNemanjaMM/EDS/wiki/Glossary#asset-definitions) (XML file) - Contains definitions of assets which are in use 
+6. [XML Schema Apply Tool](https://github.com/NNemanjaMM/EDS/wiki/Glossary#xml-schema-apply-tool) - Simple tool that applies changes on XML schema by creating library with classes that describe XML schema elements
+7. [.tm7 to Input DFD Conversion Tool](https://github.com/NNemanjaMM/EDS/wiki/Glossary#tm7-to-input-dfd-conversion-tool) - Tool that converts DFDs created with Microsoft Threat Modelling Tool to DFDs suitable for this system
 
 There are two more components that are not part of the system but are used for properly handling:
 
-6. Data flow diagram file (XML file) - This file represents the structure of a system that is to be analyzed. This is the systems main input, and it has to be in accordance with DFD XML schema (component 3).
-7. Report file (XML file) - Result of the analyzing process. Contains exploits, with their definitions, that are found for selected diagram.
+8. Data flow diagram file (XML file) - This file represents the structure of a system that is to be analyzed. This is the systems main input, and it has to be in accordance with DFD XML schema (component 3).
+9. Report file (XML file) - Result of the analyzing process. Contains exploits, with their definitions, that are found for the selected diagram.
 
 The user chooses all of the above components, except application (component 1) and rule definitions (component 2), before starting the analyzing process. Rule definition files are listed in the specific file named "locations.txt", where the user can change rule files that are in use or can add new ones.
 
@@ -84,10 +86,10 @@ The application has a modest user interface and it is easy to use.
 
 The user has to choose a location of diagram that is going to be analyzed, and location where the report will be saved. As additional settings, the user can locate another resource XML files where exploits and assets are defined or another diagram XML schema file. The picture below shows application's main window. After the user clicks "Analyze diagram and Create report" button, the process is started and the status window pops out.
 
-<p align="center"><img src="https://github.com/NNemanjaMM/EDS/blob/master/Wiki-Resources/app.jpg"/></p>
+<p align="center"><img src="https://github.com/NNemanjaMM/EDS/blob/master/Wiki-Resources/app.png"/></p>
 
 Status window shows the current state of the analyzing process and a "Cancel" button. This button can be used at any time to stop the process. You can see the status window at the picture below.
 
-<p align="center"><img src="https://github.com/NNemanjaMM/EDS/blob/master/Wiki-Resources/load.jpg"/></p>
+<p align="center"><img src="https://github.com/NNemanjaMM/EDS/blob/master/Wiki-Resources/load.png"/></p>
 
 When the process is finished successfully user is prompted to close the dialog or to locate the report. Otherwise, if the process had an error and did not finish, there is an error message displayed.
