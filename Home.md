@@ -5,7 +5,7 @@
 ## The Idea
 The project's idea is to create a flexible application for finding vulnerabilities and their potential exploits on the given data flow diagram (DFD).
 
-The input diagram is an XML document which defined under the [XML Schema](https://github.com/NNemanjaMM/EDS/blob/master/TAS-Solution/resources/schemas/DiagramSchema.xsd). This XML Schema can be modified and expanded for the specific needs of the project. The same goes for exploits and assets. If the existing definitions are not suitable and more exploits or assets are needed, the user can simply modify these XML files. If [exploit](https://github.com/NNemanjaMM/EDS/wiki/Glossary#exploit-definitions) and [asset definitions](https://github.com/NNemanjaMM/EDS/wiki/Glossary#asset-definitions) are updated the rule-engine definition files have to be updated as well, so changes can be included in the analyzing process.
+The input diagram is an XML document which defined under the [basic](https://github.com/NNemanjaMM/EDS/blob/master/EDS-Solution/resources/schemas/DiagramSchema.xsd) and [extended](https://github.com/NNemanjaMM/EDS/blob/master/EDS-Solution/resources/schemas/ComponentsSchema.xsd) XML Schema. This XML Schema can be modified and expanded for the specific needs of the project. The same goes for exploits and assets. If the existing definitions are not suitable and more exploits or assets are needed, the user can simply modify these XML files. If [exploit](https://github.com/NNemanjaMM/EDS/wiki/Glossary#exploit-definitions) and [asset definitions](https://github.com/NNemanjaMM/EDS/wiki/Glossary#asset-definitions) are updated the rule-engine definition files have to be updated as well, so changes can be included in the analyzing process.
 
 ## System structure
 
